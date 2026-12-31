@@ -76,6 +76,13 @@
     .info-list strong { color: var(--navy); display: inline-block; min-width: 135px; }
     .sdg { background: linear-gradient(145deg, #e8f5f2, #fff); }
     .sdg-number { font-size: 2.7rem; color: var(--teal); font-weight: 900; line-height: 1; }
+
+    .screenshot-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .screenshot-card { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 13px; box-shadow: var(--shadow); }
+    .screenshot-card img { display: block; width: 100%; height: 330px; object-fit: contain; background: #f1f5f9; border-radius: 10px; }
+    .screenshot-card h3 { color: var(--navy); font-size: 1rem; margin: 12px 2px 5px; }
+    .screenshot-card p { color: var(--muted); font-size: .88rem; line-height: 1.5; margin: 0 2px 4px; }
+    .figure-label { display: inline-block; color: #176b62; background: var(--mint); border-radius: 7px; padding: 3px 8px; font-size: .72rem; font-weight: 850; margin: 8px 2px 0; }
     .skills { display: flex; flex-wrap: wrap; gap: 10px; }
     .skill { background: white; border: 1px solid var(--line); padding: 9px 13px; border-radius: 10px; font-weight: 700; color: var(--navy); }
     .resource-list { padding-left: 20px; color: var(--muted); }
@@ -88,8 +95,12 @@
       nav a { font-size: .84rem; }
       .hero { padding: 70px 0 62px; }
       .grid, .about-grid { grid-template-columns: 1fr; }
+      .screenshot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .screenshot-card img { height: 260px; }
       section { padding: 58px 0; }
       .info-list strong { min-width: 112px; }
+      .screenshot-grid { grid-template-columns: 1fr; }
+      .screenshot-card img { height: auto; max-height: 560px; }
     }
   </style>
 </head>
@@ -99,7 +110,7 @@
       <a class="brand" href="#home">MF. e-Portfolio</a>
       <nav aria-label="Main navigation">
         <a href="#home">Home</a><a href="#labs">Labs</a><a href="#projects">Projects</a>
-        <a href="#reflection">Reflection</a><a href="#skills">Skills</a><a href="#resources">Resources</a>
+        <a href="#screenshots">Screenshots</a><a href="#reflection">Reflection</a><a href="#skills">Skills</a><a href="#resources">Resources</a>
       </nav>
     </div>
   </header>
@@ -132,7 +143,7 @@
           <div class="card">
             <h3>Student Information</h3>
             <ul class="info-list">
-              <li><strong>Name</strong> Mohd Fazlan bin Pumpunga</li>
+              <li><strong>Name</strong> Mohd Fazlan</li>
               <li><strong>Matric No.</strong> A193251</li>
               <li><strong>Programme</strong> Computer Science (Network Technology)</li>
               <li><strong>Instructor</strong> Dr. Norizal</li>
@@ -199,28 +210,92 @@
         <div class="section-head">
           <div class="section-kicker">Application Development</div>
           <h2>Projects</h2>
-          <p>Project demonstrations, learning outcomes and links to the source-code repositories.</p>
+          <p>Project demonstrations and repository links. GitHub repository links will be added once confirmed.</p>
         </div>
         <div class="grid">
           <article class="card project-card">
             <span class="tag">Project 1 • Lab 4 + Working Features</span>
-            <h3>Cerdik</h3>
-            <p><strong>Problem statement:</strong> This project focuses on developing the Cerdik mobile application with a structured user interface, screen navigation and working application features. It provides practical experience in organising app screens and connecting user interactions with application functionality.</p>
+            <h3>Cerdik – Project 1</h3>
+            <p><strong>Problem statement:</strong> [Add the confirmed application name and 1–2 sentence problem statement for Project 1.]</p>
             <div class="video"><iframe src="https://www.youtube.com/embed/wkIi--ckStU" title="Project 1 VSR" loading="lazy" allowfullscreen></iframe></div>
             <div class="reflection"><strong>Lessons learned</strong><p>This project provided practical experience in combining screen navigation with working application features. It strengthened my understanding of organising an Android application and connecting its interface with application logic.</p></div>
             <div class="project-links">
-              <a href="https://github.com/MohdFazlanp/Cerdik-Project1" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+              <span class="pending">GitHub link to be added</span>
             </div>
           </article>
           <article class="card project-card">
             <span class="tag">Project 2 • Lab 5 + API + Sensors + Cloud</span>
             <h3>Cerdik</h3>
-            <p><strong>Problem statement:</strong> Cerdik is an educational mobile application designed to provide an interactive digital learning experience. Project 2 extends the application with local data storage, API integration, camera or sensor-based functionality and cloud services.</p>
+            <p><strong>Problem statement:</strong> Cerdik is an educational mobile application designed to provide users with an interactive digital learning experience. It brings together mobile application features and data services to support access to learning information.</p>
             <div class="video"><iframe src="https://www.youtube.com/embed/6_2KhRJ15ec" title="Project 2 Cerdik VSR" loading="lazy" allowfullscreen></iframe></div>
-            <div class="reflection"><strong>Lessons learned</strong><p>Through this project, I gained experience integrating different Android components and services. I developed a better understanding of local data storage, API communication, sensor or camera-based features and cloud connectivity.</p></div>
+            <div class="reflection"><strong>Lessons learned</strong><p>I learned how to connect several learning features into one Android application. I implemented subject-based learning activities and quizzes, a learning summary to display quiz results, a community page for sharing posts, and a QR scanner that reads QR codes using the device camera. I also practised retrieving book information through an API and presenting the results in a mobile-friendly interface. This project improved my understanding of screen navigation, handling user input, displaying data and integrating device features.</p></div>
             <div class="project-links">
-              <a href="https://github.com/MohdFazlanp/Cerdik-Project2" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+              <span class="pending">GitHub link to be added</span>
             </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Application Evidence</div>
+          <h2>Cerdik App Screenshots</h2>
+          <p>
+            Screenshots of the Cerdik educational application, highlighting its main screens
+            and learning features developed for Project 2.
+          </p>
+        </div>
+        <div class="screenshot-grid">
+          <article class="screenshot-card">
+            <img src="images/home-screen.webp" alt="Cerdik home screen showing learning progress and available quizzes" loading="lazy">
+            <span class="figure-label">Figure 1</span>
+            <h3>Home Screen</h3>
+            <p>Provides an overview of the learner's progress, bookmarked questions and available quizzes.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="images/user-profile.webp" alt="Cerdik user profile screen" loading="lazy">
+            <span class="figure-label">Figure 2</span>
+            <h3>User Profile</h3>
+            <p>Allows learners to enter their name and select a favourite subject to personalise the learning experience.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="images/learning-summary.webp" alt="Cerdik learning summary with student information and quiz results" loading="lazy">
+            <span class="figure-label">Figure 3</span>
+            <h3>Learning Summary</h3>
+            <p>Displays student information and quiz results so learners can review their performance.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="images/learning-activities.webp" alt="Cerdik learning activities and subject quiz options" loading="lazy">
+            <span class="figure-label">Figure 4</span>
+            <h3>Learning Activities</h3>
+            <p>Organises practice activities by subject and provides access to quizzes and other learning features.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="images/learning-resources.webp" alt="Cerdik learning resources book search screen" loading="lazy">
+            <span class="figure-label">Figure 5</span>
+            <h3>Learning Resources</h3>
+            <p>Enables learners to search for educational books and view details such as title, author and publication year.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="images/learning-community.webp" alt="Cerdik learning community screen with post form and community posts" loading="lazy">
+            <span class="figure-label">Figure 6</span>
+            <h3>Learning Community</h3>
+            <p>Provides a space for learners to publish posts and share learning experiences and ideas.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="images/mathematics-quiz.webp" alt="Cerdik mathematics multiple-choice quiz screen" loading="lazy">
+            <span class="figure-label">Figure 7</span>
+            <h3>Mathematics Quiz</h3>
+            <p>Presents multiple-choice questions, tracks the current score and shows quiz progress.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="images/qr-code-scanner.webp" alt="Cerdik QR code scanner showing a scanned result" loading="lazy">
+            <span class="figure-label">Figure 8</span>
+            <h3>QR Code Scanner</h3>
+            <p>Uses the device camera to scan a QR code and displays the scanned result in the application.</p>
           </article>
         </div>
       </div>
@@ -234,13 +309,14 @@
         </div>
         <div class="card">
           <p>
-            Throughout this Mobile Programming course, I progressed from creating basic user
-            interfaces to developing applications with interaction, Material Design and screen
-            navigation. The laboratory activities helped me understand how Android application
-            components work together, including local data storage with Room. Through the projects,
-            I gained practical experience integrating application features and external services.
-            Overall, this learning journey improved my technical skills, problem-solving ability and
-            confidence in developing mobile applications.
+            Throughout this Mobile Programming course, I progressed from building basic Android
+            interfaces to developing applications with interactive screens, navigation and data
+            management. While developing Cerdik, I applied these skills to create learning activities,
+            subject-based quizzes, a learning summary, a book-search resource page, a community page
+            and a QR code scanner. I learned that integrating features such as camera access and
+            external data services requires careful testing and clear feedback for users. The
+            coursework strengthened my Kotlin and Android development skills and made me more
+            confident in planning, implementing and improving a complete mobile application.
           </p>
         </div>
       </div>
@@ -277,7 +353,7 @@
             <li>Firebase and API integration tools used in project development.</li>
             <li>AI assistance was used as a learning and development aid for brainstorming, explanations and reviewing implementation ideas. Final project content and demonstrations are based on my own coursework and work.</li>
           </ul>
-          <p class="small">The listed tools and technologies reflect the project work presented in this portfolio.</p>
+          <p class="small">Specific API and library acknowledgements can be updated to match the final project implementation.</p>
         </div>
       </div>
     </section>
