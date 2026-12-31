@@ -62,6 +62,11 @@
     .reflection { border-left: 3px solid var(--teal); padding-left: 13px; margin-top: 15px; }
     .reflection strong { color: var(--navy); }
     .project-card { border-top: 4px solid var(--teal); }
+    .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .gallery-card { background: white; border: 1px solid var(--line); border-radius: 15px; padding: 12px; box-shadow: var(--shadow); }
+    .gallery-card img { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #eef3f7; border-radius: 10px; }
+    .gallery-card h3 { color: var(--navy); font-size: 1rem; margin: 10px 2px 4px; }
+    .gallery-card p { color: var(--muted); font-size: .88rem; margin: 0 2px 5px; }
     .project-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 17px; }
     .project-links a, .project-links span {
       border: 1px solid var(--line); border-radius: 9px; padding: 9px 13px;
@@ -95,6 +100,7 @@
       nav a { font-size: .84rem; }
       .hero { padding: 70px 0 62px; }
       .grid, .about-grid { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .screenshot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .screenshot-card img { height: 260px; }
       section { padding: 58px 0; }
@@ -143,7 +149,7 @@
           <div class="card">
             <h3>Student Information</h3>
             <ul class="info-list">
-              <li><strong>Name</strong> Mohd Fazlan bin Pumpunga</li>
+              <li><strong>Name</strong> Mohd Fazlan</li>
               <li><strong>Matric No.</strong> A193251</li>
               <li><strong>Programme</strong> Computer Science (Network Technology)</li>
               <li><strong>Instructor</strong> Dr. Norizal</li>
@@ -210,7 +216,7 @@
         <div class="section-head">
           <div class="section-kicker">Application Development</div>
           <h2>Projects</h2>
-          <p>Project demonstrations and repository links. GitHub repository links will be added once confirmed.</p>
+          <p>Project demonstrations, learning outcomes and direct access to each project's source-code repository.</p>
         </div>
         <div class="grid">
           <article class="card project-card">
@@ -220,7 +226,7 @@
             <div class="video"><iframe src="https://www.youtube.com/embed/wkIi--ckStU" title="Project 1 VSR" loading="lazy" allowfullscreen></iframe></div>
             <div class="reflection"><strong>Lessons learned</strong><p>This project provided practical experience in combining screen navigation with working application features. It strengthened my understanding of organising an Android application and connecting its interface with application logic.</p></div>
             <div class="project-links">
-              <span class="pending">GitHub link to be added</span>
+              <span class="pending">View on GitHub</span>
             </div>
           </article>
           <article class="card project-card">
@@ -230,7 +236,7 @@
             <div class="video"><iframe src="https://www.youtube.com/embed/6_2KhRJ15ec" title="Project 2 Cerdik VSR" loading="lazy" allowfullscreen></iframe></div>
             <div class="reflection"><strong>Lessons learned</strong><p>I learned how to connect several learning features into one Android application. I implemented subject-based learning activities and quizzes, a learning summary to display quiz results, a community page for sharing posts, and a QR scanner that reads QR codes using the device camera. I also practised retrieving book information through an API and presenting the results in a mobile-friendly interface. This project improved my understanding of screen navigation, handling user input, displaying data and integrating device features.</p></div>
             <div class="project-links">
-              <span class="pending">GitHub link to be added</span>
+              <span class="pending">View on GitHub</span>
             </div>
           </article>
         </div>
@@ -301,6 +307,51 @@
       </div>
     </section>
 
+
+    <section id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Application Interface</div>
+          <h2>Cerdik Application Screenshots</h2>
+          <p>A visual overview of the main features developed for the Cerdik learning application.</p>
+        </div>
+        <div class="gallery">
+          <article class="gallery-card">
+            <img src="images/home-screen.webp" alt="Cerdik home screen" loading="lazy">
+            <h3>Home Screen</h3><p>Provides an overview of learning progress and available activities.</p>
+          </article>
+          <article class="gallery-card">
+            <img src="images/user-profile.webp" alt="Cerdik user profile" loading="lazy">
+            <h3>User Profile</h3><p>Allows learners to enter and manage their profile information.</p>
+          </article>
+          <article class="gallery-card">
+            <img src="images/learning-summary.webp" alt="Cerdik learning summary" loading="lazy">
+            <h3>Learning Summary</h3><p>Displays learner information and learning or quiz progress.</p>
+          </article>
+          <article class="gallery-card">
+            <img src="images/learning-activities.webp" alt="Cerdik learning activities" loading="lazy">
+            <h3>Learning Activities</h3><p>Organises subject-based activities and quizzes.</p>
+          </article>
+          <article class="gallery-card">
+            <img src="images/learning-resources.webp" alt="Cerdik learning resources" loading="lazy">
+            <h3>Learning Resources</h3><p>Supports searching for educational books and viewing book details.</p>
+          </article>
+          <article class="gallery-card">
+            <img src="images/learning-community.webp" alt="Cerdik learning community" loading="lazy">
+            <h3>Learning Community</h3><p>Provides a space for learners to share posts and ideas.</p>
+          </article>
+          <article class="gallery-card">
+            <img src="images/mathematics-quiz.webp" alt="Cerdik mathematics quiz" loading="lazy">
+            <h3>Mathematics Quiz</h3><p>Presents multiple-choice questions and tracks quiz progress.</p>
+          </article>
+          <article class="gallery-card">
+            <img src="images/qr-code-scanner.webp" alt="Cerdik QR code scanner" loading="lazy">
+            <h3>QR Code Scanner</h3><p>Uses the device camera to scan QR codes and display the result.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="reflection">
       <div class="container">
         <div class="section-head">
@@ -350,10 +401,10 @@
             <li>Android Studio and Kotlin development tools.</li>
             <li>Jetpack Compose and Material Design 3 UI toolkit.</li>
             <li>Navigation Compose and Room persistence library.</li>
-            <li>Firebase and API integration tools used in project development.</li>
+            <li>Firebase and external API services used in project development, where applicable.</li>
+            <li>Device camera functionality for QR-code scanning.</li>
             <li>AI assistance was used as a learning and development aid for brainstorming, explanations and reviewing implementation ideas. Final project content and demonstrations are based on my own coursework and work.</li>
           </ul>
-          <p class="small">Specific API and library acknowledgements can be updated to match the final project implementation.</p>
         </div>
       </div>
     </section>
@@ -362,7 +413,7 @@
   <footer>
     <div class="container">
       <strong>Mohd Fazlan</strong> · A193251<br>
-      Mobile Programming e-Portfolio · 2026
+      Mobile Programming e-Portfolio · 2026/2027
     </div>
   </footer>
 </body>
